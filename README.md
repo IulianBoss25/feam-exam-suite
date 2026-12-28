@@ -1,40 +1,38 @@
-# FEAM Exam Suite
+<div align="center">
 
-**Anul I · Semestrul 1 · FEAM, ASE București**
+# FEAM Exam Suite v1.0.0
 
-| Materii | Capitole | Modele de examen | Grupe |
-| :---: | :---: | :---: | :---: |
-| **8** | **89** | **102** | **14** |
+**Anul I · Semestrul 1 · FEAM · ASE București**
 
-Ce curs ai acum? Cât timp mai ai până la examen? Ce merită să repeți azi? Pe ecranul principal vezi următoarea evaluare, reiei ultima lecție și ajungi direct la prezențe, capitole, simulări sau medie.
+Orarul grupei tale, materia de azi și pregătirea pentru sesiune, pe PC, telefon și tabletă.
 
-![Pagina principală cu următorul examen și lecția de reluat](assets/prezentare/principal.png)
+[**Descarcă pentru Windows · 64 de biți**](https://github.com/IulianBoss25/feam-exam-suite/releases/download/v1.0.0/FEAM_Exam_Suite_v1.0.0_Setup_x64.exe) &nbsp; · &nbsp; [**Windows · 32 de biți**](https://github.com/IulianBoss25/feam-exam-suite/releases/download/v1.0.0/FEAM_Exam_Suite_v1.0.0_Setup_x86.exe) &nbsp; · &nbsp; [**Android**](https://github.com/IulianBoss25/feam-exam-suite/releases/download/v1.0.0/FEAM_Exam_Suite_v1.0.0.apk)
 
-## Orarul grupei tale
+| Materii | Capitole | Modele de examen | Întrebări | Grupe |
+| :---: | :---: | :---: | :---: | :---: |
+| **8** | **89** | **102** | **2.487** | **14** |
 
-Alegi **seria și grupa**. Orarul ține cont de săptămânile pare și impare, de vacanțe și de zilele libere. În timpul unei ore vezi sala, profesorul și minutele rămase. Poți consulta și altă grupă fără să îți schimbi profilul.
+</div>
 
-Marchezi prezența direct din orar, adaugi recuperări și corectezi zilele trecute. La fiecare curs, seminar sau lucrare vezi pragul cerut și câte absențe îți mai poți permite.
+## Cu ce începi azi?
 
-<details>
-<summary><strong>Vezi o săptămână din orarul grupei 1308</strong></summary>
+Pe pagina principală vezi cât mai ai până la următorul examen și poți relua ultima lecție. Dacă ai doar câteva minute, alege una dintre **misiunile zilnice**. Primești sugestii în funcție de ce ai citit și de rezultatele tale. Fiecare misiune încheiată îți aduce puncte de experiență și te apropie de nivelul următor.
 
-![Orarul grupei 1308 cu seminarul de Marketing în curs](assets/prezentare/orar.png)
+![Pagina principală cu următorul examen, progresul și trei misiuni pentru azi](assets/prezentare/principal.png)
 
-</details>
+## De la prima lectură la simularea completă
 
-## Din pauza dintre cursuri până în sesiune
+| Sinteze | Simulare |
+| :---: | :---: |
+| <img src="assets/prezentare/lectura.png" width="290" alt="Materii, capitole parcurse și durata estimată de lectură"> | <img src="assets/prezentare/simulare.png" width="290" alt="Test scurt și modele de examen la engleză"> |
 
-**Sinteze.** Cauți materia sau profesorul, alegi un capitol și vezi timpul estimat de lectură. Poți ordona materiile după data examenului, după nume sau după progres.
-
-**Simulare.** La engleză, de exemplu, ai 60 de minute pentru 25 de subiecte. La alte materii întâlnești și exerciții în mai mulți pași. Primești explicații, punctajul obținut, punctele din oficiu și nota finală.
-
-![Simulare la engleză cu durata, punctul din oficiu și opțiunea de recapitulare](assets/prezentare/simulare.png)
-
-**Puncte slabe.** După trei simulări complete la o materie, poți exersa separat ce ai greșit. Din explicații poți reveni la capitolul potrivit. Recapitulările nu îți schimbă media.
+- **Citește în ritmul tău.** Caută după materie sau profesor. Vezi timpul de lectură și alege capitolul care te interesează.
+- **Verifică ce ai reținut.** Testul scurt combină cinci întrebări din capitolele citite și acordă prioritate greșelilor tale. Media rămâne neschimbată.
+- **Pregătește-te în condiții de examen.** Alege un model cu timp limitat. La final vezi punctajul, punctele din oficiu, nota și explicațiile răspunsurilor.
+- **Revino la punctele slabe.** După trei simulări complete la o materie, poți exersa separat întrebările la care ai greșit.
 
 <details>
-<summary><strong>Vezi cele opt materii</strong></summary>
+<summary><strong>Vezi cele opt materii incluse</strong></summary>
 
 - Ecologie
 - Economia organizațiilor agroalimentare și de mediu
@@ -47,23 +45,41 @@ Marchezi prezența direct din orar, adaugi recuperări și corectezi zilele trec
 
 </details>
 
-## Ce intră în medie?
+## Unde ai următoarea oră?
 
-În **Media** contează ultima simulare completă de la fiecare materie. Vezi nota și procentul din punctaj, iar notele sub 5 sunt evidențiate. Materiile fără simulări încheiate rămân în afara calculului.
+Alege seria și grupa. Orarul ține cont de săptămânile pare și impare, de vacanțe și de zilele libere. Vezi ora, sala și profesorul. Poți consulta și altă grupă fără să schimbi grupa din profil.
 
-În **Rezultate** găsești și încercările anterioare. Poți compara două sesiuni, revedea răspunsurile și începe un nou model.
+**Prezențe și recuperări.** Bifează prezența direct în orar, corectează o zi trecută sau adaugă o recuperare. Pentru fiecare activitate vezi câte absențe îți mai poți permite. Alertele te anunță înainte de oră și îți atrag atenția când te apropii de limita admisă.
 
-| Sinteze | Media | Rezultate |
+**Pe Android**, poți pune următoarea oră pe ecranul principal al telefonului. Marchezi prezența de acolo și poți anula o bifare accidentală.
+
+<details>
+<summary><strong>Vezi orarul și comenzile pentru prezență</strong></summary>
+
+![Selectarea săptămânii, a seriei și a grupei, cu un seminar de sociologie rurală](assets/prezentare/orar.png)
+
+</details>
+
+## Ce înseamnă nota din simulare pentru media ta?
+
+| Media | Calculator | Rezultate |
 | :---: | :---: | :---: |
-| ![Capitole și timp de lectură pe telefon](assets/prezentare/lectura.png) | ![Media calculată din trei note, cu o notă sub 5](assets/prezentare/media.png) | ![Istoricul simulărilor pe telefon](assets/prezentare/rezultate.png) |
+| ![Media ultimelor cinci simulări pe materii](assets/prezentare/media.png) | ![Estimarea notei la Ecologie folosind punctajul de seminar](assets/prezentare/calculator.png) | ![Evoluția notelor și istoricul încercărilor](assets/prezentare/rezultate.png) |
 
-*Exemplu de calcul din imaginile de mai sus — (9,10 + 4,60 + 8,50) ÷ 3 = 7,40.*
+**Media** folosește ultima simulare completă de la fiecare materie. Notele sub 5 sunt evidențiate, iar materiile fără simulări încheiate rămân în afara calculului. În **Rezultate** vezi cum au evoluat notele și poți revedea răspunsurile.
 
-## Pe PC, telefon sau tabletă
+În **Calculator**, adaugi punctele obținute la seminar și la celelalte activități din timpul semestrului. Aplicația aplică ponderea examenului și estimează media în funcție de credite.
 
-Licența standard acoperă **un PC cu Windows și un telefon sau o tabletă cu Android**. Folosești aceeași licență pe ambele. Profilul, capitolele parcurse, prezențele și rezultatele se sincronizează când ai internet.
+> La Ecologie, o notă de **9,10** la simulare valorează **4,55 puncte** din nota finală. Dacă ai **4 puncte** la seminar, estimarea ta este **8,55**.
 
-- **Personalizare.** Alegi o temă clasică, ilustrată sau inspirată de o materie, în variantă luminoasă sau întunecată. De Crăciun și de Paște apar teme de sezon. Poți regla volumul sau opri sunetele și animațiile.
-- **Cantina.** În pauză poți consulta meniul de la Moxa, când este disponibil, și deschide pagina ASE.
+## Același progres pe PC și pe telefon
 
-*FEAM Exam Suite este un instrument independent de studiu. Notele din simulări sunt orientative. Pentru programări și condiții de evaluare, consultă anunțurile facultății.*
+La prima deschidere ai nevoie de internet pentru activare. Licența standard acoperă **un PC cu Windows și un telefon sau o tabletă cu Android**. Folosește aceeași licență pe ambele. Poți studia fără internet până la șapte zile de la ultima verificare. La reconectare, progresul, rezultatele, prezențele și preferințele se sincronizează.
+
+- Alege o temă clasică, ilustrată, de sezon sau inspirată de o materie. Poți urma automat modul luminos sau întunecat al dispozitivului și poți regla sunetele și animațiile.
+- Încheie câte o simulare la fiecare materie și treci de media **9,50** pentru a debloca permanent tema **Coroana astrală**.
+- În pauză, găsești în **Cantina** meniul de la Moxa, când este disponibil.
+
+---
+
+*Imaginile prezintă un profil demonstrativ. FEAM Exam Suite este un instrument independent de studiu. Notele și estimările sunt orientative. Pentru programări, condiții de evaluare și burse, consultă anunțurile facultății.*

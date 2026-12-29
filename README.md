@@ -1,12 +1,12 @@
 <div align="center">
 
-# FEAM Exam Suite v1.0.1
+# FEAM Exam Suite v1.0.2
 
 **Anul I · Semestrul 1 · FEAM · ASE București**
 
 Orarul grupei tale, materia de azi și pregătirea pentru sesiune, pe PC, telefon și tabletă.
 
-[**Descarcă pentru Windows · 64 de biți**](https://github.com/IulianBoss25/feam-exam-suite/releases/download/v1.0.1/FEAM_Exam_Suite_v1.0.1_Setup_x64.exe) &nbsp; · &nbsp; [**Windows · 32 de biți**](https://github.com/IulianBoss25/feam-exam-suite/releases/download/v1.0.1/FEAM_Exam_Suite_v1.0.1_Setup_x86.exe) &nbsp; · &nbsp; [**Android**](https://github.com/IulianBoss25/feam-exam-suite/releases/download/v1.0.1/FEAM_Exam_Suite_v1.0.1.apk)
+[**Descarcă pentru Windows · 64 de biți**](https://github.com/IulianBoss25/feam-exam-suite/releases/download/v1.0.2/FEAM_Exam_Suite_v1.0.2_Setup_x64.exe) &nbsp; · &nbsp; [**Windows · 32 de biți**](https://github.com/IulianBoss25/feam-exam-suite/releases/download/v1.0.2/FEAM_Exam_Suite_v1.0.2_Setup_x86.exe) &nbsp; · &nbsp; [**Android**](https://github.com/IulianBoss25/feam-exam-suite/releases/download/v1.0.2/FEAM_Exam_Suite_v1.0.2.apk)
 
 | Materii | Capitole | Modele de examen | Întrebări | Grupe |
 | :---: | :---: | :---: | :---: | :---: |
@@ -15,6 +15,12 @@ Orarul grupei tale, materia de azi și pregătirea pentru sesiune, pe PC, telefo
 </div>
 
 Pe Android, când apare o versiune nouă, aplicația te anunță. Apasă **Deschide GitHub** pentru a ajunge la pagina de descărcare.
+
+## Ce e nou în 1.0.2
+
+Poți citi acordul și informațiile despre confidențialitate în română sau engleză. La actualizare vezi un rezumat al schimbărilor. Îți păstrezi licența și progresul, iar în **Setări** poți reciti acordul și vedea data acceptării.
+
+Când activezi o licență, alegi explicit dacă vrei să primești imediat materialele. Ultima confirmare poate fi consultată și copiată din aplicație.
 
 ## Cu ce începi azi?
 

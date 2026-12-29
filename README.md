@@ -6,7 +6,13 @@
 
 Orarul grupei tale, materia de azi și pregătirea pentru sesiune, pe PC, telefon și tabletă.
 
-[**Descarcă pentru Windows · 64 de biți**](https://github.com/IulianBoss25/feam-exam-suite/releases/download/v1.0.2/FEAM_Exam_Suite_v1.0.2_Setup_x64.exe) &nbsp; · &nbsp; [**Windows · 32 de biți**](https://github.com/IulianBoss25/feam-exam-suite/releases/download/v1.0.2/FEAM_Exam_Suite_v1.0.2_Setup_x86.exe) &nbsp; · &nbsp; [**Android**](https://github.com/IulianBoss25/feam-exam-suite/releases/download/v1.0.2/FEAM_Exam_Suite_v1.0.2.apk)
+**Windows 10/11 (recomandat):** [**Descarcă din Microsoft Store**](https://apps.microsoft.com/detail/9P59FSL99424) — actualizări automate prin Store
+
+**Windows 7 SP1+ / instalare directă (`.exe`):** [**Setup x64 (64 de biți)**](https://github.com/IulianBoss25/feam-exam-suite/releases/download/v1.0.2/FEAM_Exam_Suite_v1.0.2_Setup_x64.exe) &nbsp; · &nbsp; [**Setup x86 (32 de biți)**](https://github.com/IulianBoss25/feam-exam-suite/releases/download/v1.0.2/FEAM_Exam_Suite_v1.0.2_Setup_x86.exe)
+
+**Android:** [**Descarcă APK**](https://github.com/IulianBoss25/feam-exam-suite/releases/download/v1.0.2/FEAM_Exam_Suite_v1.0.2.apk)
+
+<sub>Fișierul <code>.msix</code> din secțiunea Releases este pachetul nesemnat al ediției Microsoft Store; pe Windows 10/11 instalează aplicația direct din <a href="https://apps.microsoft.com/detail/9P59FSL99424">Microsoft Store</a>.</sub>
 
 | Materii | Capitole | Modele de examen | Întrebări | Grupe |
 | :---: | :---: | :---: | :---: | :---: |
